@@ -1,0 +1,12 @@
+# personal notes and not commited files
+personal/
+
+*.png
+
+docs/ai_log.md
+docs/PROJECT_BRIEF.md
+
+# source_data
+data/
+source_data/
+*.csv
